@@ -164,6 +164,7 @@ body.no-db.m-recv .stagebar{bottom:max(80px,calc(env(safe-area-inset-bottom) + 6
 body.m-recv #foot{display:flex;flex-wrap:wrap;justify-content:center;align-content:center;gap:0 18px;position:fixed;left:0;right:0;bottom:0;z-index:6;height:calc(92px + env(safe-area-inset-bottom));padding:4px 8px env(safe-area-inset-bottom);background:#f8f5ec;border-top:3px solid #ab8d58;font-size:13px;font-weight:700}
 #foot a{color:#132346;text-decoration:none;line-height:27px}
 body.m-recv .layout{grid-template-rows:calc(100dvh - 92px - env(safe-area-inset-bottom));height:auto}
+@media(max-width:560px){#foot a{line-height:21px}body.m-recv #foot{gap:0 12px;padding-top:2px}}
 </style></head><body>
 <template id="tpl">
 <div class="layout">
